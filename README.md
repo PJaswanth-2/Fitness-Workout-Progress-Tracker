@@ -104,7 +104,8 @@ If you'd rather not use `setup.bat`:
 
 ```bat
 python -m venv .venv
-.venv\Scripts\activate
+.venv\Scripts\activate for computer terminal 
+source .venv/bin/activate for git hub codespace 
 pip install -r requirements.txt
 python seed.py
 streamlit run app.py
